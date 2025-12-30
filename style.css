@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #020617, #0f172a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main app */
+.app {
+    width: 900px;
+    height: 600px;
+    display: flex;
+    background: #020617;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+/* CONTACTS */
+.contacts {
+    width: 300px;
+    padding: 20px;
+    background: #020617;
+    color: white;
+    border-right: 1px solid #1e293b;
+}
+
+.contacts h2 {
+    margin-bottom: 20px;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.contact:hover {
+    background: #1e293b;
+}
+
+.contact.active {
+    background: #1e40af;
+}
+
+.contact img {
+    border-radius: 50%;
+}
+
+.contact h4 {
+    font-size: 14px;
+}
+
+.contact p {
+    font-size: 12px;
+    color: #cbd5f5;
+}
+
+/* CHAT */
+.chat {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: #020617;
+    color: white;
+}
+
+/* Header */
+.chat-header {
+    padding: 15px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.chat-header span {
+    font-size: 12px;
+    color: #22c55e;
+}
+
+/* Messages */
+.chat-body {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    overflow-y: auto;
+}
+
+.msg {
+    max-width: 65%;
+    padding: 10px 14px;
+    border-radius: 14px;
+    font-size: 14px;
+}
+
+.msg.left {
+    background: #1e293b;
+    align-self: flex-start;
+}
+
+.msg.right {
+    background: #2563eb;
+    align-self: flex-end;
+}
+
+/* Footer */
+.chat-footer {
+    display: flex;
+    padding: 12px;
+    border-top: 1px solid #1e293b;
+}
+
+.chat-footer input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+
+.chat-footer button {
+    margin-left: 10px;
+    padding: 10px 18px;
+    border-radius: 20px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
